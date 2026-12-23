@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / Office temp files
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.pptx
+~$*.xlsx
+
+# Large raw/intermediate transaction CSVs (~45 MB each; reproducible from UCI URL)
+# All engineered feature CSVs, trained models, SQLite DB, figures, report, and slides ARE included.
+data/online_retail_raw.csv
+data/online_retail_clean.csv
+
+# Secrets / local env
+.env
+.streamlit/secrets.toml
