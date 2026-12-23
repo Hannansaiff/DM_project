@@ -17,11 +17,13 @@ from .config import (
     COURSE,
     DATE_LABEL,
     DEPARTMENT,
+    ENROLLMENT_ID,
     FIGURES_DIR,
     PROJECT_TITLE,
     REPORTS_DIR,
     RESULTS_JSON_PATH,
     SCREENSHOTS_DIR,
+    STUDENT_NAME,
     UNIVERSITY,
 )
 
@@ -262,7 +264,7 @@ def generate_report() -> Path:
             ["Evaluation Outcome", f"{CLO} (Comprehensive Practical Implementation)"],
             ["Dataset", "UCI Online Retail Real-World Dataset (541,909 raw transactions)"],
             ["Submitted To", "Course Instructor — Department of Computer Science"],
-            ["Submitted By", "[Student Name / Enrollment ID]"],
+            ["Submitted By", f"{STUDENT_NAME} ({ENROLLMENT_ID})"],
             ["Submission Date", DATE_LABEL],
         ],
         col_widths=[2.4, 4.2],

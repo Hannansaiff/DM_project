@@ -32,6 +32,8 @@ COURSE = "Data Mining"
 CLASS_SECTION = "BSIT-7-A"
 CLO = "CLO4"
 DATE_LABEL = "December 2026"
+STUDENT_NAME = "Hana Khan"
+ENROLLMENT_ID = "03-135232-024"
 
 # Cohesive visual palette (Deep Navy / Slate / Teal / Coral / Amber)
 PALETTE = {

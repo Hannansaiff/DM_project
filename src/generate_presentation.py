@@ -16,11 +16,13 @@ from .config import (
     COURSE,
     DATE_LABEL,
     DEPARTMENT,
+    ENROLLMENT_ID,
     FIGURES_DIR,
     PROJECT_TITLE,
     REPORTS_DIR,
     RESULTS_JSON_PATH,
     SCREENSHOTS_DIR,
+    STUDENT_NAME,
     UNIVERSITY,
 )
 
@@ -200,7 +202,7 @@ def generate_presentation() -> Path:
 
     p3 = tf.add_paragraph()
     p3.space_before = Pt(28)
-    r3 = _add_run(p3, f"{COURSE} ({CLASS_SECTION})  •  Final Semester Project  •  {CLO} Evaluation\nReal-World Dataset • 6 Core Techniques (100% Syllabus) • Live Dashboard & REST API\n{DATE_LABEL}  |  Presented by: [Student Name / Enrollment ID]")
+    r3 = _add_run(p3, f"{COURSE} ({CLASS_SECTION})  •  Final Semester Project  •  {CLO} Evaluation\nReal-World Dataset • 6 Core Techniques (100% Syllabus) • Live Dashboard & REST API\n{DATE_LABEL}  |  Presented by: {STUDENT_NAME} ({ENROLLMENT_ID})")
     r3.font.size = Pt(13)
     r3.font.color.rgb = RGBColor(0x94, 0xA3, 0xB8)
     _notes(s1, "Welcome judges/instructor. Present ShopPulse DM as a 100% syllabus-covering Data Mining system with live deployment.")
